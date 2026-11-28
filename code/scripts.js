@@ -6,7 +6,7 @@ const navItems =
     ? [
         { name: "Not a Perfect Science", link: "/", target: "", mobileOnly: false },
         { name: "All They Ask Is Everything", link: "/all-they-ask-is-everything", target: "", mobileOnly: false },
-        { name: "Events", link: "/events", target: "", mobileOnly: false },
+        // { name: "Events", link: "/events", target: "", mobileOnly: false },
         { name: "About", link: "/about", target: "", mobileOnly: false },
         // { name: "Other writing", link: "/writing", target: "", mobileOnly: false },
         { name: "Contact", link: "/contact", target: "", mobileOnly: false },
@@ -23,7 +23,7 @@ const navItems =
         // { name: "The Novel", link: "index.html", target: "", mobileOnly: false },
         { name: "Not a Perfect Science", link: "index.html", target: "", mobileOnly: false },
         { name: "All They Ask Is Everything", link: "all-they-ask-is-everything.html", target: "", mobileOnly: false },
-        { name: "Events", link: "events.html", target: "" },
+        // { name: "Events", link: "events.html", target: "" },
         { name: "About", link: "about.html", target: "", mobileOnly: false },
         // { name: "Other writing", link: "writing.html", target: "" },
         { name: "Contact", link: "contact.html", target: "", mobileOnly: false },
